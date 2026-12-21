@@ -1,0 +1,55 @@
+# ☀️ Solar Powered Car
+
+## 📌 Project Overview
+The Solar Powered Car is a basic electric vehicle model that demonstrates the practical application of renewable solar energy. It uses a solar panel to convert sunlight into electrical energy, which powers a DC motor to produce mechanical motion and drive the vehicle.
+
+This project was developed as a hands-on engineering demonstration to understand solar energy conversion, basic motor operation, and electric vehicle concepts.
+
+## 🎯 Objectives
+- To demonstrate the conversion of solar energy into electrical energy.
+- To understand the working principle of a DC motor.
+- To explore the applications of renewable energy in transportation.
+- To develop a basic model of a solar-powered electric vehicle.
+
+## ⚙️ Components Used
+1. Solar Panel
+2. DC Motor
+3. Wheels
+4. Axles
+5. Connecting Wires
+6. Cardboard Base
+7. Motor Holder
+8. Supporting Materials
+
+## 🔬 Working Principle
+The solar panel receives sunlight and converts it into electrical energy. This energy is transferred to the DC motor through connecting wires. The motor converts electrical energy into mechanical energy, which drives the axle and rotates the wheels, allowing the car to move forward.
+
+**Energy Conversion:**
+
+Solar Energy → Electrical Energy → Mechanical Energy → Motion
+
+## 🚀 Applications
+- Educational demonstration models.
+- Solar-powered toy vehicles.
+- Renewable energy projects.
+- Basic electric vehicle concepts.
+- Demonstration of solar energy conversion.
+- Future development of solar-assisted transportation.
+
+## 📸 Project Demonstration
+The repository includes photographs of the developed solar-powered car prototype.
+
+## 🌱 Future Improvements
+- Improving the vehicle's structural design.
+- Enhancing energy conversion efficiency.
+- Exploring additional energy storage options.
+- Developing an improved solar-powered vehicle model.
+
+## 👥 Project Details
+- **Project Name:** Solar Powered Car
+- **Domain:** Electronics and Renewable Energy
+- **Project Type:** Hardware-Based Mini Project
+- **Institution:** KPR Institute of Engineering and Technology
+
+## 💡 Conclusion
+This project provided practical exposure to renewable energy conversion and basic electric vehicle mechanisms. It helped us understand how solar energy can be utilized as an alternative energy source for vehicle applications.
